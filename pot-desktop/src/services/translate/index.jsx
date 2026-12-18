@@ -20,7 +20,6 @@ import * as _ollama from './ollama';
 import * as _ecdict from './ecdict';
 import * as _lingva from './lingva';
 import * as _libretranslate from './libretranslate';
-import * as _local_ai from './local_ai';
 
 export const deepl = _deepl;
 export const bing = _bing;
@@ -44,4 +43,3 @@ export const ollama = _ollama;
 export const ecdict = _ecdict;
 export const lingva = _lingva;
 export const libretranslate = _libretranslate;
-export const local_ai = _local_ai;

@@ -1,0 +1,18 @@
+{
+    "file":  "Pot.Translate.Next_3.4.4_x64_zh-CN.msi",
+    "version":  "3.4.4",
+    "product":  "Pot Translate Next",
+    "language":  "2052",
+    "template":  "x64;0",
+    "upgradeCode":  "{36A5331F-FAC7-5F96-BA61-A293AAB740A7}",
+    "productCode":  "{29F06627-51AF-4C0F-9F86-30AE0F89409F}",
+    "bytes":  36294656,
+    "sha256":  "B4F693204C4A997B385CAD059EFA18F23DD639490AA5C604E9CF51810BA241BF",
+    "embeddedExeSha256":  "6000269686B293FC7759FF6172ED9449A1258A5ECB68B00F12811F7908ACA4EB",
+    "embeddedFiles":  [
+                          {
+                              "bytes":  49996800,
+                              "name":  "-ddaenqh.exe|Pot Translate Next.exe"
+                          }
+                      ]
+}

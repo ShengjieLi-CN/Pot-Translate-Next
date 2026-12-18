@@ -24,7 +24,6 @@ mod updater;
 mod window;
 mod window_material;
 mod libretranslate;
-mod local_ai;
 
 use backup::*;
 use clipboard::*;
@@ -148,18 +147,6 @@ fn main() {
             libretranslate::libretranslate_status,
             libretranslate::libretranslate_install,
             libretranslate::libretranslate_translate,
-            local_ai::local_ai_probe_hardware,
-            local_ai::local_ai_get_catalog,
-            local_ai::local_ai_get_state,
-            local_ai::local_ai_update_settings,
-            local_ai::local_ai_download_model,
-            local_ai::local_ai_cancel_download,
-            local_ai::local_ai_delete_model,
-            local_ai::local_ai_import_gguf,
-            local_ai::local_ai_install_runtime,
-            local_ai::local_ai_ensure_running,
-            local_ai::local_ai_unload_runtime,
-            local_ai::local_ai_runtime_status,
             window_material::set_window_material,
             reload_store,
             selection_translate::selection_payload,
@@ -213,8 +200,6 @@ fn main() {
         .run(|_app_handle, event| {
             if let tauri::RunEvent::ExitRequested { api, .. } = event {
                 api.prevent_exit();
-            } else if let tauri::RunEvent::Exit = event {
-                local_ai::shutdown_on_exit();
             }
         });
 }

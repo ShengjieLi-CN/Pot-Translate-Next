@@ -192,11 +192,9 @@ fn on_view_log_click(app: &AppHandle) {
 }
 fn on_restart_click(app: &AppHandle) {
     info!("============== Restart App ==============");
-    crate::local_ai::shutdown_on_exit();
     app.restart();
 }
 fn on_quit_click(app: &AppHandle) {
-    crate::local_ai::shutdown_on_exit();
     app.global_shortcut_manager().unregister_all().unwrap();
     info!("============== Quit App ==============");
     app.exit(0);
