@@ -10,7 +10,7 @@ use tauri::WindowBuilder;
 use window_shadows::set_shadow;
 
 // Get daemon window instance
-fn get_daemon_window() -> Window {
+pub(crate) fn get_daemon_window() -> Window {
     let app_handle = APP.get().unwrap();
     match app_handle.get_window("daemon") {
         Some(v) => v,

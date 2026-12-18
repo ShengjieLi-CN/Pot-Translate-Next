@@ -93,9 +93,10 @@ export function selectionServiceConfig(name, config) {
     // instruction to the request; never change the user's saved service prompt.
     if (name.startsWith('plugin.local.ai.'))
         return { ...config, systemPrompt: `${instruction} Translate from {from} into {to}.` };
-    if (['openai', 'ollama', 'chatglm'].includes(name))
+    if (['openai', 'ollama', 'chatglm', 'local_ai'].includes(name))
         return {
             ...config,
+            ...(name === 'local_ai' ? { _forceCustomPrompt: true } : {}),
             promptList: [
                 { role: 'system', content: instruction },
                 { role: 'user', content: user },

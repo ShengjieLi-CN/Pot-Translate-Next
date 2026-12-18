@@ -393,6 +393,7 @@
                     "title": "剑桥词典"
                 },
                 "libretranslate": { "title": "LibreTranslate 离线翻译" },
+                "local_ai": { "title": "本地 AI 翻译" },
                 "caiyun": {
                     "title": "彩云小译",
                     "token": "Token"

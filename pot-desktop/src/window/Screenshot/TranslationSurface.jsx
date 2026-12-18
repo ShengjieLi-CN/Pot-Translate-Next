@@ -22,7 +22,7 @@ import './style.css';
 import { screenshotBackground } from '../../utils/screenshot_layout.mjs';
 
 const defaultTranslations = ['deepl', 'bing', 'lingva', 'yandex', 'google', 'ecdict'];
-const promptServices = ['openai', 'ollama', 'chatglm', 'geminipro'];
+const promptServices = ['openai', 'ollama', 'chatglm', 'geminipro', 'local_ai'];
 const dictionaries = ['ecdict', 'bing_dict', 'cambridge_dict'];
 
 async function loadService(type, key) {

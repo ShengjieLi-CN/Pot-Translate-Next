@@ -2,9 +2,9 @@
 
 基于 [Pot Desktop](https://github.com/pot-app/pot-desktop) 二次开发的桌面翻译工具，专注中文使用体验。支持自动输入翻译、划词翻译、截图原位翻译和同声传译。
 
-[下载 Windows x64 中文版 MSI](https://github.com/ShengjieLi-CN/Pot-Translate-Next/releases/latest) · [查看 3.4.2 更新说明](https://github.com/ShengjieLi-CN/Pot-Translate-Next/releases/tag/v3.4.2)
+[下载 Windows x64 中文版 MSI](https://github.com/ShengjieLi-CN/Pot-Translate-Next/releases/latest) · [查看 3.4.3 更新说明](https://github.com/ShengjieLi-CN/Pot-Translate-Next/releases/tag/v3.4.3)
 
-3.4.2 移除截图翻译工具栏中的 OCR 选项显示，界面更简洁；仅面向 Windows。
+3.4.3 新增「本地 AI 翻译」（硬件自动体检、≤7B 翻译特化模型推荐与 GPU 加速）及本地 HTTP 桥接接口，支持 Chrome / Edge / Safari 浏览器插件与服务设置实时联动；仅面向 Windows。
 
 ## 功能演示
 
